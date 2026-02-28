@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reaction Battle</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      height: 100vh;
+      position: relative;
+      overflow: hidden;
+      background: #111;
+      color: white;
+    }
+
+    #reactionBtn {
+      position: absolute;
+      padding: 20px 40px;
+      font-size: 24px;
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+      display: none;
+      border-radius: 10px;
+    }
+
+    h1 {
+      margin-top: 40px;
+    }
+
+    #comment {
+      color: hotpink;
+      font-style: italic;
+      min-height: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>⚡ Reaction Battle ⚡</h1>
+
+  <h2 id="message">Connecting...</h2>
+
+  <h3 id="scoreboard">Score: 0 - 0</h3>
+
+  <h3 id="comment"></h3>
+
+  <button id="reactionBtn">CLICK ME!</button>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
